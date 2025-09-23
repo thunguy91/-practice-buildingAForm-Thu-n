@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+</head>
+
+<body>
+    <header>
+        <h2>Feedback Form</h2> 
+        <p>We'd love to hear your feedback!</p>
+    </header>
+
+    <main>
+        <form>
+            <!--Name-->
+            <div class="field">
+                <label for="name-input">Full Name</label> 
+                <input id="name-input" name="name-input" type="text" required/>
+            </div>
+        
+            <!--Email-->
+            <div class="field">   
+                <label for="email-input">Email Address</label>
+                <input id="email-input" name="email-input" type="email" required/>
+            </div>
+            <!--Password-->
+            <div class="field">  
+                <label for="password-input">Password</label>
+                <input id="password-input" name="password-input" type="password" minlength="8" required/>
+            </div>
+            
+            <!--Feedback Category-->
+            <label for="feedbackCat">Feedback Category</label>
+            <select name="feedbackCat" id="feedbackCat" required>
+                <option value="" selected>Please select one...</option>
+                <option value="customerService">Customer Service</option>
+                <option value="product">Product</option>
+                <option value="operations">Operations</option>
+                <option value="marketing">Marketing</option>
+            </select>
+
+            <!--Preferred Contact Method-->
+            <fieldset>
+                <legend>Preferred Contact Method:</legend>
+                <label for="email-contact">
+                    <input type="radio" id="email-contact" name="contact" value="email" checked> Email
+                </label>
+                <label for="phone-contact">
+                    <input type="radio" id="phone-contact" name="contact" value="phone"> Phone
+                </label>
+            </fieldset>
+                
+            
+            <fieldset>
+                <legend>Features of Interest:</legend>
+                <input type="checkbox" name="extra-features" id="extra-features"> Gumball Dispenser <br>
+                <input type="checkbox" name="extra-features" id="extra-features"> Eggs? <br>
+                <input type="checkbox" name="extra-features" id="extra-features"> Lane Assist <br>
+                <input type="checkbox" name="extra-features" id="extra-features"> Dark Mode <br>
+            </fieldset>
+            <br>
+            
+            <label for="comments">Comments</label><br>
+            <textarea id="comments" name="comments" placeholder="Enter comments here"></textarea><br>
+            
+            <button type="submit">Submit Form</button>
+        
+        </form>
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2025 Squad
+        </p>
+    </footer>
+</body>
+</html>
+
+<!-- 
+The form should collect the
+following details from the user:
+○ Full Name (Text Input)
+○ Email Address (Email Input)
+○ Password (Password Input for account verification)
+○ Feedback Category (Dropdown/Select Input)
+○ Preferred Contact Method (Radio Buttons)
+○ Additional Features of Interest (Checkboxes)
+○ Comments (Textarea)
+○ Submit Button (to send the data) 
+
+
+Requirements:
+○ Use appropriate <label> elements for each input to improve
+accessibility.
+○ Group related inputs using <fieldset> and <legend>.
+○ Add placeholder text to guide users where applicable.
+○ Ensure required fields are marked using the required attribute.
+
+
+Bonus Challenge:
+○ Include validation attributes like maxlength, minlength, or pattern
+where applicable.
+○ Add the checked or selected attribute to provide default selections.
+-->
